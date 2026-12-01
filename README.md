@@ -40,7 +40,7 @@
   ## Relevant directories
 
   - `configuration/bench_*_4g.cfg`, `bench_*_5g*.cfg` — example 4G/5G testbed
-    configurations at different bandwidth tiers (5, 10, 20, 50, 100 Mbps)
+    configurations
   - `configuration/experiment_latency_variation/` — experiment setup for the
     core-network latency sweep
   - `infrastructure/` and `application/` — MahiMahi integration and ML offload
